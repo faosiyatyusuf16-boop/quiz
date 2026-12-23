@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #e0f1e8; /* Soft mint green background from your image */
+  color: #2b4246;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 14px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0 0 8px 0;
+  color: #2b4246;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 20px 0;
+}
+
+.star {
+  color: #0c7d69;
+}
+
+.error-msg {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+/* Two-column layout for First/Last name and Radio buttons */
+.form-row {
+  display: flex;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #2b4246;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+.radio-box:hover {
+  border-color: #0c7d69;
+}
+
+/* Bordered Radio Cards matching your screenshot */
+.radio-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.selected-radio {
+  background-color: #e0f1e8;
+  border-color: #0c7d69;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #0c7d69;
+  cursor: pointer;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin: 8px 0 20px 0;
+  cursor: pointer;
+}
+
+/* Dark Teal Submit Button */
+.primary-btn {
+  width: 100%;
+  padding: 13px;
+  background-color: #0c7d69;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background-color: #096151;
+}
+
+/* Active Quiz & Results Styling */
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option-btn {
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+}
+
+.option-btn:hover {
+  border-color: #0c7d69;
+  background: #f8fafc;
+}
+
+.option-btn.correct {
+  background: #dcfce7;
+  border-color: #16a34a;
+}
+
+.option-btn.wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+}
+
+.score-box {
+  background: #e0f1e8;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 18px;
+  text-align: center;
+  margin: 16px 0;
+}
+
+.note-text {
+  font-size: 14px;
+  color: #475569;
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 500px) {
+  .card {
+    padding: 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .radio-box {
+    margin-bottom: 10px;
+  }
+}
