@@ -1,185 +1,135 @@
 export const questions = [
   {
-    question: "Which keyword creates a constant variable in JavaScript?",
-    options: ["var", "let", "const", "static"],
-    answer: "const",
+    question: "Which planet in our solar system is known as the Red Planet?",
+    options: ["Venus", "Mars", "Jupiter", "Saturn"],
+    answer: "Mars",
+  },
+  {
+    question: "What is the largest ocean on Earth?",
+    options: [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean",
+    ],
+    answer: "Pacific Ocean",
+  },
+  {
+    question: "How many continents are there in the world?",
+    options: ["5", "6", "7", "8"],
+    answer: "7",
+  },
+  {
+    question: "Which country is home to the Kangaroo?",
+    options: ["South Africa", "Brazil", "Australia", "India"],
+    answer: "Australia",
+  },
+  {
+    question: "What gas do plants absorb from the atmosphere to make food?",
+    options: ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    answer: "Carbon Dioxide",
+  },
+  {
+    question: "Which is the longest river in Africa?",
+    options: ["River Niger", "Congo River", "Zambezi River", "Nile River"],
+    answer: "Nile River",
+  },
+  {
+    question: "How many hours are there in three full days?",
+    options: ["48 hours", "60 hours", "72 hours", "96 hours"],
+    answer: "72 hours",
+  },
+  {
+    question: "Which organ in the human body pumps blood?",
+    options: ["Lungs", "Brain", "Heart", "Liver"],
+    answer: "Heart",
+  },
+  {
+    question: "What is the capital city of France?",
+    options: ["Berlin", "Madrid", "Rome", "Paris"],
+    answer: "Paris",
+  },
+  {
+    question: "Which animal is known as the 'King of the Jungle'?",
+    options: ["Tiger", "Elephant", "Lion", "Cheetah"],
+    answer: "Lion",
+  },
+  {
+    question: "How many colors are there in a standard rainbow?",
+    options: ["5", "6", "7", "8"],
+    answer: "7",
+  },
+  {
+    question: "Which sport is played at Wimbledon?",
+    options: ["Football", "Golf", "Tennis", "Basketball"],
+    answer: "Tennis",
+  },
+  {
+    question: "What is the hardest natural substance on Earth?",
+    options: ["Gold", "Iron", "Diamond", "Silver"],
+    answer: "Diamond",
   },
   {
     question:
-      "Which React hook is used to manage state in a functional component?",
-    options: ["useEffect", "useState", "useRef", "useMemo"],
-    answer: "useState",
+      "Which fruit is famous for keeping the doctor away if eaten once a day?",
+    options: ["Banana", "Orange", "Apple", "Mango"],
+    answer: "Apple",
   },
   {
-    question: "What does JSX stand for?",
-    options: [
-      "JavaScript XML",
-      "Java Syntax Extension",
-      "JSON XML",
-      "JavaScript Extra",
-    ],
-    answer: "JavaScript XML",
+    question: "In which direction does the sun rise?",
+    options: ["North", "South", "East", "West"],
+    answer: "East",
   },
   {
     question:
-      "How do you pass data from a parent component to a child component in React?",
-    options: ["State", "Props", "Hooks", "Events"],
-    answer: "Props",
+      "How many players are on a standard football (soccer) team on the pitch?",
+    options: ["9", "10", "11", "12"],
+    answer: "11",
   },
   {
     question:
-      "Which array method creates a new array by transforming every element?",
-    options: ["forEach()", "filter()", "map()", "find()"],
-    answer: "map()",
+      "Which country gifted the Statue of Liberty to the United States?",
+    options: ["United Kingdom", "France", "Germany", "Canada"],
+    answer: "France",
   },
   {
-    question:
-      "What is the correct syntax to render a JavaScript variable inside JSX?",
-    options: ["{{ variable }}", "{ variable }", "( variable )", "[ variable ]"],
-    answer: "{ variable }",
+    question: "What is the boiling point of water at sea level?",
+    options: ["50°C", "90°C", "100°C", "120°C"],
+    answer: "100°C",
   },
   {
-    question:
-      "Which operator checks both value and data type equality in JavaScript?",
-    options: ["==", "=", "===", "!="],
-    answer: "===",
+    question: "Which bird is a universal symbol of peace?",
+    options: ["Eagle", "Dove", "Owl", "Peacock"],
+    answer: "Dove",
   },
   {
-    question: "What does the 'useEffect' hook primarily handle in React?",
-    options: [
-      "Styling components",
-      "Side effects like timers or API calls",
-      "Routing between pages",
-      "Creating global CSS",
-    ],
-    answer: "Side effects like timers or API calls",
+    question: "How many months of the year have 31 days?",
+    options: ["5", "6", "7", "8"],
+    answer: "7",
   },
   {
-    question: "Which HTML attribute is replaced by 'className' in JSX?",
-    options: ["id", "style", "class", "name"],
-    answer: "class",
+    question: "What is the largest mammal in the world?",
+    options: ["African Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+    answer: "Blue Whale",
   },
   {
-    question: "What does `typeof null` return in JavaScript?",
-    options: ["'null'", "'undefined'", "'object'", "'number'"],
-    answer: "'object'",
+    question: "Which instrument has black and white keys?",
+    options: ["Guitar", "Violin", "Piano", "Drums"],
+    answer: "Piano",
   },
   {
-    question: "Why is the 'key' prop required when rendering lists in React?",
-    options: [
-      "To style list items",
-      "To help React identify which items changed or moved",
-      "To sort the array automatically",
-      "To pass data to CSS",
-    ],
-    answer: "To help React identify which items changed or moved",
+    question: "What is the main ingredient in guacamole?",
+    options: ["Tomato", "Avocado", "Cucumber", "Spinach"],
+    answer: "Avocado",
   },
   {
-    question: "Which JavaScript method removes the last element from an array?",
-    options: ["shift()", "pop()", "push()", "slice()"],
-    answer: "pop()",
+    question: "Which season comes directly after summer?",
+    options: ["Winter", "Spring", "Autumn (Fall)", "Monsoon"],
+    answer: "Autumn (Fall)",
   },
   {
-    question: "What is the Virtual DOM in React?",
-    options: [
-      "A browser plugin",
-      "A lightweight copy of the real DOM kept in memory",
-      "A database for React apps",
-      "A CSS framework",
-    ],
-    answer: "A lightweight copy of the real DOM kept in memory",
-  },
-  {
-    question:
-      "Which keyword is used to handle errors in a JavaScript try block?",
-    options: ["error", "catch", "throw", "finally"],
-    answer: "catch",
-  },
-  {
-    question: "How must React component names always begin?",
-    options: [
-      "With an underscore (_)",
-      "With a lowercase letter",
-      "With a capital letter",
-      "With a dollar sign ($)",
-    ],
-    answer: "With a capital letter",
-  },
-  {
-    question:
-      "Which array method returns only elements that pass a specific test?",
-    options: ["map()", "reduce()", "filter()", "push()"],
-    answer: "filter()",
-  },
-  {
-    question: "What does JSON stand for?",
-    options: [
-      "JavaScript Object Notation",
-      "Java Standard Object Name",
-      "JavaScript Online Network",
-      "Java Source Open Node",
-    ],
-    answer: "JavaScript Object Notation",
-  },
-  {
-    question: "Which React event handler detects when a button is clicked?",
-    options: ["onclick", "onPress", "onClick", "onTap"],
-    answer: "onClick",
-  },
-  {
-    question: "What will `Boolean('')` evaluate to in JavaScript?",
-    options: ["true", "false", "null", "undefined"],
-    answer: "false",
-  },
-  {
-    question:
-      "Which tool is commonly used to bundle and run modern React apps quickly?",
-    options: ["Vite", "MySQL", "Apache", "jQuery"],
-    answer: "Vite",
-  },
-  {
-    question: "What is the purpose of `localStorage` in a web browser?",
-    options: [
-      "To store data permanently in the browser even after refresh",
-      "To speed up Wi-Fi",
-      "To compile React code",
-      "To host images online",
-    ],
-    answer: "To store data permanently in the browser even after refresh",
-  },
-  {
-    question: "Which symbol is used for the spread operator in JavaScript?",
-    options: ["***", "...", "&&&", ":::"],
-    answer: "...",
-  },
-  {
-    question: "In React, what happens when a component's state updates?",
-    options: [
-      "The whole website reloads",
-      "The component re-renders to reflect the new state",
-      "The browser clears cookies",
-      "Nothing happens until refresh",
-    ],
-    answer: "The component re-renders to reflect the new state",
-  },
-  {
-    question: "Which method converts a JavaScript object into a JSON string?",
-    options: [
-      "JSON.parse()",
-      "JSON.stringify()",
-      "JSON.toObject()",
-      "JSON.convert()",
-    ],
-    answer: "JSON.stringify()",
-  },
-  {
-    question: "What does a React component return?",
-    options: [
-      "An SQL query",
-      "JSX (UI elements)",
-      "A CSS stylesheet",
-      "An HTTP server",
-    ],
-    answer: "JSX (UI elements)",
+    question: "How many sides does a hexagon have?",
+    options: ["5", "6", "7", "8"],
+    answer: "6",
   },
 ];
