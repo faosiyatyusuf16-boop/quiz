@@ -26,11 +26,9 @@ function AuthScreen({ onLoginSuccess, totalQuestions }) {
     e.preventDefault();
     setError("");
 
-    // Get existing registered users from localStorage
     const savedUsers = JSON.parse(localStorage.getItem("quizUsers")) || [];
 
     if (isLoginMode) {
-      // LOGIN LOGIC
       if (!formData.email.trim() || !formData.password.trim()) {
         setError("Please enter both your email and password.");
         return;
@@ -49,7 +47,6 @@ function AuthScreen({ onLoginSuccess, totalQuestions }) {
 
       onLoginSuccess(foundUser);
     } else {
-      // REGISTRATION LOGIC
       if (
         !formData.firstName.trim() ||
         !formData.lastName.trim() ||
@@ -73,7 +70,6 @@ function AuthScreen({ onLoginSuccess, totalQuestions }) {
         return;
       }
 
-      // Save new user to localStorage
       const updatedUsers = [...savedUsers, formData];
       localStorage.setItem("quizUsers", JSON.stringify(updatedUsers));
 
@@ -97,7 +93,6 @@ function AuthScreen({ onLoginSuccess, totalQuestions }) {
 
       {error && <p className="error-msg">{error}</p>}
 
-      {/* Show First & Last Name ONLY when registering */}
       {!isLoginMode && (
         <div className="form-row">
           <div className="form-group">
@@ -150,7 +145,6 @@ function AuthScreen({ onLoginSuccess, totalQuestions }) {
         />
       </div>
 
-      {/* Show Mode, Note & Consent ONLY when registering */}
       {!isLoginMode && (
         <>
           <div className="form-group">

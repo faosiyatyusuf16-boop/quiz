@@ -42,13 +42,11 @@ function App() {
   return (
     <div className="container">
       {!player ? (
-        /* SCREEN 1: REGISTER OR LOGIN */
         <AuthScreen
           onLoginSuccess={(user) => setPlayer(user)}
           totalQuestions={questions.length}
         />
       ) : isFinished ? (
-        /* SCREEN 3: RESULTS SCREEN */
         <div className="card">
           <h1>Quiz Completed!</h1>
           <p className="subtitle">
@@ -72,7 +70,6 @@ function App() {
           </button>
         </div>
       ) : (
-        /* SCREEN 2: ACTIVE QUIZ */
         <div className="card">
           <div className="quiz-top">
             <span>Hi, {player.firstName}!</span>
